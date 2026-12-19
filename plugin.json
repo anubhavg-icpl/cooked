@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "anubhav-cooking-skills",
+  "version": "0.1.0",
+  "description": "Ten agent skills for cooking with AI: build loops, agent swarms, walkthrough fixes, blunt reviews, original ideas and prompt translation.",
+  "author": { "name": "Anubhav Gain" }
+}

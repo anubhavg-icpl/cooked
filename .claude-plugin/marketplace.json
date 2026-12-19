@@ -1,0 +1,12 @@
+{
+  "name": "anubhav-cooking-skills",
+  "owner": { "name": "Anubhav Gain" },
+  "metadata": { "description": "Anubhav Cooking Skills for coding agents." },
+  "plugins": [
+    {
+      "name": "anubhav-cooking-skills",
+      "source": "./",
+      "description": "Ten agent skills for cooking with AI: build loops, agent swarms, walkthrough fixes, blunt reviews, original ideas and prompt translation."
+    }
+  ]
+}

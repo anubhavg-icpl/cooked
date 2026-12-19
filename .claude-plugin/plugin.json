@@ -1,0 +1,10 @@
+{
+  "name": "anubhav-cooking-skills",
+  "version": "0.1.0",
+  "description": "Ten agent skills for cooking with AI: build loops, agent swarms, walkthrough fixes, blunt reviews, original ideas and prompt translation.",
+  "author": { "name": "Anubhav Gain" },
+  "homepage": "https://github.com/anubhavg-icpl/cooked",
+  "repository": "https://github.com/anubhavg-icpl/cooked",
+  "license": "MIT",
+  "keywords": ["skills", "vibe-coding", "subagents", "swarm", "prompting"]
+}
