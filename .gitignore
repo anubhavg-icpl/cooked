@@ -1,0 +1,10 @@
+# Local agent state: holds session memory, must never be published
+.claude/
+.claude-flow/
+.swarm/
+
+evals/results/
+__pycache__/
+*.pyc
+.env
+.DS_Store
